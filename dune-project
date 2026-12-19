@@ -21,7 +21,6 @@
  (bug_reports "https://github.com/RCmerci/melange-edn/issues")
  (depends
   (ocaml (= 5.5.2))
-  (dune (= 3.24.2))
   (alcotest (and :with-test (>= 1.5.0)))))
 
 (package
@@ -38,7 +37,6 @@
  (bug_reports "https://github.com/RCmerci/melange-edn/issues")
  (depends
   (ocaml (= 5.5.2))
-  (dune (= 3.24.2))
   (melange-edn-core (= :version))
   (yojson (>= 3.0.0))
   (alcotest (and :with-test (>= 1.5.0)))))
@@ -57,10 +55,8 @@
  (bug_reports "https://github.com/RCmerci/melange-edn/issues")
  (depends
   (ocaml (= 5.5.2))
-  (dune (= 3.24.2))
   (melange-edn-core (= :version))
   (js_of_ocaml (= 6.5.0))
-  (js_of_ocaml-compiler (= 6.5.0))
   (alcotest (and :with-test (>= 1.5.0)))))
 
 (package
@@ -77,7 +73,6 @@
  (bug_reports "https://github.com/RCmerci/melange-edn/issues")
  (depends
   (ocaml (= 5.5.2))
-  (dune (= 3.24.2))
   (melange-edn-core (= :version))
   (melange (= 7.0.1-55))
   (alcotest (and :with-test (>= 1.5.0)))))
@@ -96,10 +91,8 @@
  (bug_reports "https://github.com/RCmerci/melange-edn/issues")
  (depends
   (ocaml (= 5.5.2))
-  (dune (= 3.24.2))
   (melange-edn-core (= :version))
   (ppxlib (>= 0.36.0))
   (js_of_ocaml (and :with-test (= 6.5.0)))
-  (js_of_ocaml-compiler (and :with-test (= 6.5.0)))
   (melange-edn-melange (and :with-test (= :version)))
   (melange (and :with-test (= 7.0.1-55)))))
