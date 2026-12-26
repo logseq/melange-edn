@@ -173,6 +173,8 @@ let text =
 
 ## Development
 
+Build with opam 2.6.1, Dune 3.24.2 and the versions pinned in `dune-project`.
+
 Run the test suite:
 
 ```sh

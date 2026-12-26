@@ -20,7 +20,7 @@
  (homepage "https://github.com/RCmerci/melange-edn")
  (bug_reports "https://github.com/RCmerci/melange-edn/issues")
  (depends
-  (ocaml  (>= 5.1.1))
+  (ocaml (= 5.5.2))
   (alcotest (and :with-test (>= 1.5.0)))))
 
 (package
@@ -36,7 +36,7 @@
  (homepage "https://github.com/RCmerci/melange-edn")
  (bug_reports "https://github.com/RCmerci/melange-edn/issues")
  (depends
-  (ocaml  (>= 5.1.1))
+  (ocaml (= 5.5.2))
   (melange-edn-core (= :version))
   (yojson (>= 3.0.0))
   (alcotest (and :with-test (>= 1.5.0)))))
@@ -54,9 +54,9 @@
  (homepage "https://github.com/RCmerci/melange-edn")
  (bug_reports "https://github.com/RCmerci/melange-edn/issues")
  (depends
-  (ocaml  (>= 5.1.1))
+  (ocaml (= 5.5.2))
   (melange-edn-core (= :version))
-  (js_of_ocaml (>= 5.7.0))
+  (js_of_ocaml (= 6.5.0))
   (alcotest (and :with-test (>= 1.5.0)))))
 
 (package
@@ -72,9 +72,9 @@
  (homepage "https://github.com/RCmerci/melange-edn")
  (bug_reports "https://github.com/RCmerci/melange-edn/issues")
  (depends
-  (ocaml  (>= 5.1.1))
+  (ocaml (= 5.5.2))
   (melange-edn-core (= :version))
-  (melange (>= 5.0.0-52))
+  (melange (= 7.0.1-55))
   (alcotest (and :with-test (>= 1.5.0)))))
 
 (package
@@ -90,9 +90,9 @@
  (homepage "https://github.com/RCmerci/melange-edn")
  (bug_reports "https://github.com/RCmerci/melange-edn/issues")
  (depends
-  (ocaml  (>= 5.1.1))
+  (ocaml (= 5.5.2))
   (melange-edn-core (= :version))
   (ppxlib (>= 0.36.0))
-  (js_of_ocaml (and :with-test (>= 5.7.0)))
+  (js_of_ocaml (and :with-test (= 6.5.0)))
   (melange-edn-melange (and :with-test (= :version)))
-  (melange (and :with-test (>= 5.0.0-52)))))
+  (melange (and :with-test (= 7.0.1-55)))))
